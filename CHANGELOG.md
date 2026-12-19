@@ -1,0 +1,8 @@
+# Changelog
+
+Every change sent from Figma, in plain words. Versions: breaking changes raise the first number (2.0.0), new things the middle one (1.1.0), fixes and tweaks the last one (1.0.1).
+
+## Unreleased
+
+### Added
+- First version: 46 colour jobs, 10 text styles, 51 components and a docs site.
